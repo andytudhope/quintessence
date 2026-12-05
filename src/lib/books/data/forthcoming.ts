@@ -13,6 +13,8 @@ export interface ForthcomingTitle {
   description?: string;
   /** Genre the title will belong to once published. */
   category?: CategorySlug;
+  /** Front-cover image. When set, the tile shows the cover instead of the generated card. */
+  coverImage?: string;
 }
 
 export const forthcoming: ForthcomingTitle[] = [
@@ -20,9 +22,10 @@ export const forthcoming: ForthcomingTitle[] = [
     id: 'biography-imam-ali',
     title: 'A Biography of Imam ʿAlī',
     category: 'quran-islam',
+    coverImage: '/images/book-covers/biography-imam-ali.jpg',
     epigraph: `“I am less than what you say, and more than what you think.”`,
     description:
-      `More has been written about Imam ʿAlī than about any figure of Islam save the Prophet himself. This book sets out to know the man. Here is the boy who carried food to the Prophet in the Cave of Ḥirāʾ; the warrior who, when his fallen enemy spat in his face at the Trench, paused until his anger on his own behalf had cooled; the caliph who walked the market of Kūfa in plain cloth, urging full measure; and the husband who said of Fāṛima, “Whenever I looked at her, my cares and sorrows fell away.”` +
+      `More has been written about Imam ʿAlī than about any figure of Islam save the Prophet himself. This book sets out to know the man. Here is the boy who carried food to the Prophet in the Cave of Ḥirāʾ; the warrior who, when his fallen enemy spat in his face at the Trench, paused until his anger on his own behalf had cooled; the caliph who walked the market of Kūfa in plain cloth, urging full measure; and the husband who said of Fāṭima, “Whenever I looked at her, my cares and sorrows fell away.”` +
       `\n\n` +
       `Part One tells his life, from his birth inside the Kaʿba to the dawn prayer in Kūfa at which he was struck down. Part Two gathers his own words: the Covenant to Mālik al-Ashtar, which reminds a governor that every subject is “either a brother to you in religion, or your like in creation”; the testament to his son al-Ḥasan; sermons, sayings and judgements; and poems attributed to him.` +
       `\n\n` +
@@ -37,6 +40,7 @@ export const forthcoming: ForthcomingTitle[] = [
     id: 'biography-twelve-imams',
     title: 'Biography of the Twelve Imams of the Ahl al-Bayt',
     category: 'quran-islam',
+    coverImage: '/images/book-covers/biography-twelve-imams.jpg',
     epigraph: `Twelve lives, one line of guidance: from ʿAlī, born inside the Kaʿba, to the awaited Mahdī.`,
     description:
       `Biography of the Twelve Imams is drawn from the Kitāb al-Irshād of al-Shaykh al-Mufīd (d. 413 AH / 1022 CE), among the earliest and most trusted lives of the Imams. Abridged by Shaykh Fadhlalla Haeri and set in clear modern English, it sets aside the chains of transmission but keeps the eyewitnesses, so the reader stands where they stood.` +
@@ -53,18 +57,19 @@ export const forthcoming: ForthcomingTitle[] = [
     ],
   },
   {
-    id: 'life-of-hearts',
-    title: 'The Life of Hearts',
-    subtitle: 'Prophet Muhammad: From the Shia Traditions of the Ahl al-Bayt',
+    id: 'enlivened-hearts',
+    title: 'Enlivened Hearts',
+    subtitle: 'Prophet Muhammad: From the Traditions of the Ahl al-Bayt',
     category: 'quran-islam',
+    coverImage: '/images/book-covers/enlivened-hearts.jpg',
     description:
-      `At Uhud, wounded in the face, the Prophet caught his own blood and flung it upward, and not one drop came back to earth, lest punishment fall upon the world. Urged to curse his enemies, he prayed instead, “O God, guide my people, for they do not know.” This is The Life of Hearts: the life of the Prophet Muhammad as the traditions of his household, the Ahl al-Bayt, remember it.` +
+      `At Uhud, wounded in the face, the Prophet caught his own blood and flung it upward, and not one drop came back to earth, lest punishment fall upon the world. Urged to curse his enemies, he prayed instead, “O God, guide my people, for they do not know.” This is Enlivened Hearts: the life of the Prophet Muhammad as the traditions of his household, the Ahl al-Bayt, remember it.` +
       `\n\n` +
       `Its author, Muhammad Bāqir al-Majlisī (1627–1699), was Shaykh al-Islam of Safavid Isfahān. This adaptation of the second volume of his Hayāt al-Qulūb draws on James L. Merrick’s translation of 1850 and Syed Athar Husain S. H. Rizvi’s complete translation, from which much that Merrick omitted is restored.` +
       `\n\n` +
       `It runs from the light of Muhammad before creation to Ghadīr Khumm and his last morning. Through wonder and hardship walks a man who knew love, grief, exile, betrayal, sacrifice and forgiveness, yet was so wholly turned towards God, so attuned to the Highest Will, that the world itself answered him.` +
       `\n\n` +
-      `Al-Majlisī called it The Life of Hearts, not the life of minds. May it open your heart to the Life of all Hearts, who changed our world forever.`,
+      `Al-Majlisī did not call it the life of minds; he called it Ḥayāt al-Qulūb — that which brings hearts to life. May it open your heart to the Life of all Hearts, who changed our world forever.`,
     credits: [{ role: 'Adapted & edited by', name: 'Leyya Kalla' }],
   },
   {
