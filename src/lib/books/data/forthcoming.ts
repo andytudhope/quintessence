@@ -15,9 +15,27 @@ export interface ForthcomingTitle {
   category?: CategorySlug;
   /** Front-cover image. When set, the tile shows the cover instead of the generated card. */
   coverImage?: string;
+  /** Per-title meta description for the detail page's <head>. */
+  metaDescription?: string;
 }
 
 export const forthcoming: ForthcomingTitle[] = [
+  {
+    id: 'enlivened-hearts',
+    title: 'Enlivened Hearts',
+    subtitle: 'Prophet Muhammad: From the Traditions of the Ahl al-Bayt',
+    category: 'quran-islam',
+    coverImage: '/images/book-covers/enlivened-hearts.jpg',
+    description:
+      `At Uhud, wounded in the face, the Prophet caught his own blood and flung it upward, and not one drop came back to earth, lest punishment fall upon the world. Urged to curse his enemies, he prayed instead, “O God, guide my people, for they do not know.” This is Enlivened Hearts: the life of the Prophet Muhammad as the traditions of his household, the Ahl al-Bayt, remember it.` +
+      `\n\n` +
+      `Its author, Muhammad Bāqir al-Majlisī (1627–1699), was Shaykh al-Islam of Safavid Isfahān. This adaptation of the second volume of his Hayāt al-Qulūb draws on James L. Merrick’s translation of 1850 and Syed Athar Husain S. H. Rizvi’s complete translation, from which much that Merrick omitted is restored.` +
+      `\n\n` +
+      `It runs from the light of Muhammad before creation to Ghadīr Khumm and his last morning. Through wonder and hardship walks a man who knew love, grief, exile, betrayal, sacrifice and forgiveness, yet was so wholly turned towards God, so attuned to the Highest Will, that the world itself answered him.` +
+      `\n\n` +
+      `Al-Majlisī did not call it the life of minds; he called it Ḥayāt al-Qulūb — that which brings hearts to life. May it open your heart to the Life of all Hearts, who changed our world forever.`,
+    credits: [{ role: 'Adapted & edited by', name: 'Leyya Kalla' }],
+  },
   {
     id: 'biography-imam-ali',
     title: 'A Biography of Imam ʿAlī',
@@ -57,20 +75,27 @@ export const forthcoming: ForthcomingTitle[] = [
     ],
   },
   {
-    id: 'enlivened-hearts',
-    title: 'Enlivened Hearts',
-    subtitle: 'Prophet Muhammad: From the Traditions of the Ahl al-Bayt',
-    category: 'quran-islam',
-    coverImage: '/images/book-covers/enlivened-hearts.jpg',
+    id: 'bahr-al-madid-allusions',
+    title: 'al-Baḥr al-Madīd: The Allusions',
+    subtitle: 'The Forty-Two Sūra Collection · Volume One',
+    author: 'Aḥmad ibn ʿAjība',
+    category: 'irfan-sufism',
+    metaDescription:
+      `al-Baḥr al-Madīd: The Allusions — Ibn ʿAjība's Sufi allusions on forty-two sūras of the Qurʾān, in English. Forthcoming from Quintessence Publishing.`,
     description:
-      `At Uhud, wounded in the face, the Prophet caught his own blood and flung it upward, and not one drop came back to earth, lest punishment fall upon the world. Urged to curse his enemies, he prayed instead, “O God, guide my people, for they do not know.” This is Enlivened Hearts: the life of the Prophet Muhammad as the traditions of his household, the Ahl al-Bayt, remember it.` +
+      `For every passage of the Qurʾān he explained, Aḥmad ibn ʿAjība gave two readings: first the outward sense, then an ishāra, an allusion to what the verse says to the heart of the traveller on the path. This volume gathers those allusions from forty-two sūras into a single book of spiritual guidance.` +
       `\n\n` +
-      `Its author, Muhammad Bāqir al-Majlisī (1627–1699), was Shaykh al-Islam of Safavid Isfahān. This adaptation of the second volume of his Hayāt al-Qulūb draws on James L. Merrick’s translation of 1850 and Syed Athar Husain S. H. Rizvi’s complete translation, from which much that Merrick omitted is restored.` +
+      `Ibn ʿAjība (1747–1809) was a Moroccan scholar and a master of the Shādhilī–Darqāwī path. His commentary, al-Baḥr al-Madīd ("The Vast Ocean"), is one of the great Sufi readings of the Qurʾān. This edition presents its Allusions section by section, with the Qurʾānic verses in Arabic and English, notes on the figures he cites, and a glossary.` +
       `\n\n` +
-      `It runs from the light of Muhammad before creation to Ghadīr Khumm and his last morning. Through wonder and hardship walks a man who knew love, grief, exile, betrayal, sacrifice and forgiveness, yet was so wholly turned towards God, so attuned to the Highest Will, that the world itself answered him.` +
+      `Here the stories of the prophets become a map of the soul, and the flood becomes a call: "O earth of the soul, swallow thy water." Ibn ʿAjība draws on the Ḥikam of Ibn ʿAṭāʾ Allāh, on al-Qushayrī and al-Wartajībī, and on the sayings of his own Shādhilī masters.` +
       `\n\n` +
-      `Al-Majlisī did not call it the life of minds; he called it Ḥayāt al-Qulūb — that which brings hearts to life. May it open your heart to the Life of all Hearts, who changed our world forever.`,
-    credits: [{ role: 'Adapted & edited by', name: 'Leyya Kalla' }],
+      `The book is practical as well as contemplative. Its themes are courtesy with God, companionship with His friends, poverty and remembrance, and the passage from knowledge to witnessing.` +
+      `\n\n` +
+      `A master's reading of the Qurʾān as a guide for the heart, now in English.`,
+    credits: [
+      { role: 'Translated by', name: 'Hadeer Allam' },
+      { role: 'Edited by', name: 'Leyya Kalla' },
+    ],
   },
   {
     id: 'dawning-lights-of-certitude',
