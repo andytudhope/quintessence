@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { ForthcomingTitle } from '@/lib/books/data/forthcoming';
 
 const GOLD = '#c8a862';
@@ -23,9 +24,25 @@ interface ComingSoonCardProps {
  * same at every size.
  */
 export default function ComingSoonCard({ item, className = '' }: ComingSoonCardProps) {
+  // When a real front cover exists, show it instead of the generated card.
+  if (item.coverImage) {
+    return (
+      <div className={`relative aspect-[2/3] rounded-lg overflow-hidden shadow-md ${className}`}>
+        <Image
+          src={item.coverImage}
+          alt={item.title}
+          fill
+          sizes="(max-width: 768px) 50vw, 25vw"
+          className="object-cover"
+          unoptimized
+        />
+      </div>
+    );
+  }
+
   return (
     <div
-      className={`relative flex flex-col items-center justify-between text-center rounded-lg shadow-md aspect-[10/14] overflow-hidden ${className}`}
+      className={`relative flex flex-col items-center justify-between text-center rounded-lg shadow-md aspect-[2/3] overflow-hidden ${className}`}
       style={{
         background: 'linear-gradient(158deg,#313f9c 0%,#2b3991 50%,#1e2767 100%)',
         color: CREAM,
