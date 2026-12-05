@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { forthcoming } from '@/lib/books/data/forthcoming';
@@ -6,6 +7,16 @@ import ComingSoonCard from '@/components/books/ComingSoonCard';
 type PageParams = {
   params: Promise<{ id: string }>;
 };
+
+export async function generateMetadata({ params }: PageParams): Promise<Metadata> {
+  const { id } = await params;
+  const item = forthcoming.find((f) => f.id === id);
+  if (!item) return {};
+  return {
+    title: `${item.title} — Quintessence Publishing`,
+    description: item.metaDescription,
+  };
+}
 
 export default async function Page({ params }: PageParams) {
   const { id } = await params;
