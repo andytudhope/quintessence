@@ -98,6 +98,29 @@ export const forthcoming: ForthcomingTitle[] = [
     ],
   },
   {
+    id: 'the-utmost-elucidation',
+    title: 'The Utmost Elucidation',
+    subtitle: 'In the Discernment of Time',
+    author: 'Dāwūd al-Qayṣarī',
+    category: 'irfan-sufism',
+    metaDescription:
+      `The Utmost Elucidation — Dāwūd al-Qayṣarī's Sufi treatise on the metaphysics of time (dahr, ḥudūth dahrī, the cosmic days), in a facing-page Arabic–English edition. Forthcoming from Quintessence Publishing.`,
+    description:
+      `Everything that exists passes through time, yet few books dare to ask what time is. In this short treatise Dāwūd al-Qayṣarī does — bringing the full metaphysics of the school of Ibn ʿArabī to bear on the oldest question in philosophy.` +
+      `\n\n` +
+      `Qayṣarī (d. 751/1350) was the foremost early commentator on Ibn ʿArabī's Fuṣūṣ al-Ḥikam and a key link in the line that runs from al-Qūnawī through al-Kāshānī. Read from within the tradition of the Ahl al-Bayt, his Nihāyat al-Bayān sets out, in four short chapters, what time is, whether it is beginningless and endless, how it divides, and the great "days" of the Qurʾān.` +
+      `\n\n` +
+      `At its heart is a quiet revolution: that the world is preceded not in time but in perpetuity — origination in the aeon, ḥudūth dahrī — set down here some three centuries before the idea became famous in the school of Mīr Dāmād. And dahr, Qayṣarī reminds us, is a Name of God: "Revile not dahr, for dahr is God."` +
+      `\n\n` +
+      `From the instant to the aeon, he reads time as the measure of the persistence of existence, and follows it out to the cosmic days — where a single day may be a thousand years, or fifty thousand, or the blink of an eye.` +
+      `\n\n` +
+      `This edition presents the treatise for the first time with the Arabic text and a fresh, readable English translation on facing pages. A classic of ʿirfān on the metaphysics of time, now in English.`,
+    credits: [
+      { role: 'Translated by', name: 'Hadeer Allam' },
+      { role: 'Edited by', name: 'Leyya Kalla' },
+    ],
+  },
+  {
     id: 'dawning-lights-of-certitude',
     title: 'The Dawning Lights of Certitude',
     subtitle: 'On the Secrets of the Commander of the Faithful',
