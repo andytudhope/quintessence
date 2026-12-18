@@ -38,7 +38,9 @@ export const forthcoming: ForthcomingTitle[] = [
   },
   {
     id: 'biography-imam-ali',
-    title: 'A Biography of Imam ʿAlī',
+    title: 'Imam ʿAlī',
+    subtitle: 'A Selection from His Life and Character',
+    author: 'Dr Sayyid Ayad al-Ḥasanī',
     category: 'quran-islam',
     coverImage: '/images/book-covers/biography-imam-ali.jpg',
     epigraph: `“I am less than what you say, and more than what you think.”`,
@@ -47,7 +49,7 @@ export const forthcoming: ForthcomingTitle[] = [
       `\n\n` +
       `Part One tells his life, from his birth inside the Kaʿba to the dawn prayer in Kūfa at which he was struck down. Part Two gathers his own words: the Covenant to Mālik al-Ashtar, which reminds a governor that every subject is “either a brother to you in religion, or your like in creation”; the testament to his son al-Ḥasan; sermons, sayings and judgements; and poems attributed to him.` +
       `\n\n` +
-      `Selected by Shaykh Fadhlalla Haeri, translated by Mohammed Alsalman and edited in modern English, it is the companion to Biography of the Twelve Imams.`,
+      `Selected by Shaykh Fadhlalla Haeri, translated by Mohammed Alsalman and edited in modern English, it is the companion to The Twelve Imams.`,
     credits: [
       { role: 'Selected by', name: 'Shaykh Fadhlalla Haeri' },
       { role: 'Translated by', name: 'Mohammed Alsalman' },
@@ -56,20 +58,21 @@ export const forthcoming: ForthcomingTitle[] = [
   },
   {
     id: 'biography-twelve-imams',
-    title: 'Biography of the Twelve Imams of the Ahl al-Bayt',
+    title: 'The Twelve Imams',
+    subtitle: 'A Selection from Their Lives',
+    author: 'Shaykh Fadhlalla Haeri',
     category: 'quran-islam',
     coverImage: '/images/book-covers/biography-twelve-imams.jpg',
     epigraph: `Twelve lives, one line of guidance: from ʿAlī, born inside the Kaʿba, to the awaited Mahdī.`,
     description:
-      `Biography of the Twelve Imams is drawn from the Kitāb al-Irshād of al-Shaykh al-Mufīd (d. 413 AH / 1022 CE), among the earliest and most trusted lives of the Imams. Abridged by Shaykh Fadhlalla Haeri and set in clear modern English, it sets aside the chains of transmission but keeps the eyewitnesses, so the reader stands where they stood.` +
+      `The Twelve Imams is drawn from the Kitāb al-Irshād of al-Shaykh al-Mufīd (d. 413 AH / 1022 CE), among the earliest and most trusted lives of the Imams. Abridged by Shaykh Fadhlalla Haeri and set in clear modern English, it sets aside the chains of transmission but keeps the eyewitnesses, so the reader stands where they stood.` +
       `\n\n` +
       `The geese cry out at dawn as ʿAlī steps into his courtyard on the morning he is struck: “Leave them — they are wailing mourners.” On the road to Iraq the poet al-Farazdaq tells al-Ḥusayn that “the hearts of the people are with you, but their swords are against you.” A boy of nine, al-Jawād, leaves the judge Yaḥyā ibn Aktham stammering before the caliph. Al-Riḍā walks barefoot through Marw to the ʿĪd prayer, and the city is shaken with weeping.` +
       `\n\n` +
       `Between the narratives, the Imams speak for themselves in sermons, prayers and counsels.` +
       `\n\n` +
-      `A short and inviting way into the lives of the Imams, and the companion to Biography of Imam ʿAlī.`,
+      `A short and inviting way into the lives of the Imams, and the companion to Imam ʿAlī.`,
     credits: [
-      { role: 'Selected by', name: 'Shaykh Fadhlalla Haeri' },
       { role: 'Translated by', name: 'Hadeer Allam' },
       { role: 'Edited by', name: 'Leyya Kalla' },
     ],
