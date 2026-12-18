@@ -85,6 +85,8 @@ export const forthcoming: ForthcomingTitle[] = [
     description:
       `For every passage of the Qurʾān he explained, Aḥmad ibn ʿAjība gave two readings: first the outward sense, then an ishāra, an allusion to what the verse says to the heart of the traveller on the path. This volume gathers those allusions from forty-two sūras into a single book of spiritual guidance.` +
       `\n\n` +
+      `The sūras, in the order of the muṣḥaf: al-Fātiḥa (1), al-Tawba (9), Hūd (11), al-Naḥl (16), al-Isrāʾ (17), al-Kahf (18), al-Nūr (24), al-Shuʿarāʾ (26), al-Naml (27), al-Qaṣaṣ (28), al-ʿAnkabūt (29), al-Sajda (32), Yā Sīn (36), al-Ṣāffāt (37), Ṣād (38), Fuṣṣilat (41), al-Dukhān (44), al-Aḥqāf (46), Qāf (50), al-Ṭūr (52), al-Najm (53), al-Qamar (54), al-Raḥmān (55), al-Wāqiʿa (56), al-Ḥadīd (57), al-Jumuʿa (62), al-Munāfiqūn (63), al-Mulk (67), al-Muddaththir (74), al-Qiyāma (75), al-Insān (76), al-Nabaʾ (78), al-Burūj (85), al-Aʿlā (87), al-Ghāshiya (88), al-Balad (90), al-Ḍuḥā (93), al-Sharḥ (94), al-Qadr (97), al-Ikhlāṣ (112), al-Falaq (113), and al-Nās (114).` +
+      `\n\n` +
       `Ibn ʿAjība (1747–1809) was a Moroccan scholar and a master of the Shādhilī–Darqāwī path. His commentary, al-Baḥr al-Madīd ("The Vast Ocean"), is one of the great Sufi readings of the Qurʾān. This edition presents its Allusions section by section, with the Qurʾānic verses in Arabic and English, notes on the figures he cites, and a glossary.` +
       `\n\n` +
       `Here the stories of the prophets become a map of the soul, and the flood becomes a call: "O earth of the soul, swallow thy water." Ibn ʿAjība draws on the Ḥikam of Ibn ʿAṭāʾ Allāh, on al-Qushayrī and al-Wartajībī, and on the sayings of his own Shādhilī masters.` +
