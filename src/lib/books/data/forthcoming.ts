@@ -168,4 +168,64 @@ export const forthcoming: ForthcomingTitle[] = [
       { role: 'Edited by', name: 'Leyya Kalla' },
     ],
   },
+  {
+    id: 'the-unlockings',
+    title: 'The Unlockings',
+    subtitle: 'Keys to the Secrets of the Bezels of Wisdom',
+    author: 'Ṣadr al-Dīn al-Qūnawī',
+    category: 'irfan-sufism',
+    metaDescription:
+      `The Unlockings (al-Fukūk) — Ṣadr al-Dīn al-Qūnawī's keys to the secrets of each bezel of Ibn al-ʿArabī's Fuṣūṣ al-Ḥikam. The seminal reading of the Fuṣūṣ, in English for the first time. Forthcoming from Quintessence Publishing.`,
+    description:
+      `Every later commentary on Ibn al-ʿArabī's Fuṣūṣ al-Ḥikam traces back to one source: the man who received the book from its author's own hands.` +
+      `\n\n` +
+      `Ṣadr al-Dīn al-Qūnawī (d. 673/1274) was Ibn al-ʿArabī's foremost disciple, closest companion and stepson — the channel through whom the whole school of waḥdat al-wujūd passed to the Persian-speaking world. His Kitāb al-Fukūk is the first and most authoritative word on the Fuṣūṣ, and it stands behind every great commentary that followed, from al-Jandī and al-Kāshānī to al-Qayṣarī.` +
+      `\n\n` +
+      `Yet al-Fukūk — "the unlockings" — is not a running commentary. It is a ring of keys. For each of the twenty-seven bezels it turns a single lock: the governing secret of that chapter, the reason that particular wisdom is joined to that particular prophet. Where the long commentaries explain, al-Fukūk reveals the hinge on which each explanation turns.` +
+      `\n\n` +
+      `Concise, demanding and luminous, it is the seed of the entire commentarial tradition and the closest reading we have to Ibn al-ʿArabī's own intent.` +
+      `\n\n` +
+      `Read from within the tradition of the Ahl al-Bayt, it is presented here in English for the first time — the master-key to the most influential book of Islamic mysticism.`,
+    credits: [{ role: 'Edited by', name: 'Leyya Kalla' }],
+  },
+  {
+    id: 'bezels-of-wisdom-commentary',
+    title: 'Commentary on the Bezels of Wisdom',
+    subtitle: 'Maṭlaʿ Khuṣūṣ al-Kalim',
+    author: 'Dāwūd al-Qayṣarī',
+    category: 'irfan-sufism',
+    metaDescription:
+      `Commentary on the Bezels of Wisdom (Maṭlaʿ Khuṣūṣ al-Kalim) — Dāwūd al-Qayṣarī's systematic commentary on Ibn al-ʿArabī's Fuṣūṣ al-Ḥikam, the standard teaching text of ʿirfān, its body brought into English. Forthcoming from Quintessence Publishing.`,
+    description:
+      `The Fuṣūṣ al-Ḥikam is the most influential — and most difficult — book of Islamic mysticism. For seven centuries, readers seeking to enter it have reached for one commentary above all.` +
+      `\n\n` +
+      `Dāwūd al-Qayṣarī (d. 751/1350) gathered the insights of his predecessors — al-Qūnawī, al-Jandī, al-Kāshānī — into the complete and systematic exposition of Ibn al-ʿArabī's masterwork. His Maṭlaʿ Khuṣūṣ al-Kalim became, and remains, the standard teaching text of theoretical ʿirfān, studied in the seminaries to this day.` +
+      `\n\n` +
+      `It opens with a celebrated prolegomena that lays out the whole metaphysics of the school — being and its unfolding, the divine names, the fixed entities, the Perfect Human, prophethood and sainthood — and then moves, phrase by phrase, through all twenty-seven bezels, from Adam to Muhammad.` +
+      `\n\n` +
+      `Mukhtar Ali's Horizons of Being brought the prolegomena into English. This edition carries the work forward into the body of the commentary itself — Qayṣarī's phrase-by-phrase reading of all twenty-seven bezels — the natural companion to the prolegomena, and the completion of it.` +
+      `\n\n` +
+      `Read from within the tradition of the Ahl al-Bayt, it is presented here in a fresh, modern English translation, pitched for today's reader: the key that unlocks the Fuṣūṣ, now in English.`,
+    credits: [{ role: 'Edited by', name: 'Leyya Kalla' }],
+  },
+  {
+    id: 'compendium-of-secrets',
+    title: 'Compendium of Secrets',
+    subtitle: 'The Sum of Secrets and the Source of Lights',
+    author: 'Sayyid Ḥaydar al-Āmulī',
+    category: 'irfan-sufism',
+    metaDescription:
+      `Compendium of Secrets (Jāmiʿ al-Asrār wa-Manbaʿ al-Anwār) — Sayyid Ḥaydar al-Āmulī's summa reconciling Twelver Shiʿism with the ʿirfān of Ibn al-ʿArabī. The foundational text of Shiʿi mysticism, in its first complete English translation. Forthcoming from Quintessence Publishing.`,
+    description:
+      `Can a Shiʿi be a Sufi, and a Sufi a Shiʿi? One book answered yes so completely that it founded a tradition.` +
+      `\n\n` +
+      `Sayyid Ḥaydar al-Āmulī (d. after 787/1385) was the great synthesiser of Shiʿi spirituality — a sayyid of the Ahl al-Bayt who entered the school of Ibn al-ʿArabī and never saw a contradiction. His Jāmiʿ al-Asrār wa-Manbaʿ al-Anwār is his masterwork: not a commentary but a summa, a single vast architecture of the inner sciences.` +
+      `\n\n` +
+      `It reconciles the Law, the Path and the Reality — sharīʿa, ṭarīqa, ḥaqīqa — as one undivided way, and it marries Twelver Shiʿism to the metaphysics of divine oneness, arguing that the true believer, the true knower and the true friend of God are one. At its heart stands walāya, sainthood, with the Imams as its living locus and seal.` +
+      `\n\n` +
+      `Ranging across tawḥīd, the divine names, prophethood and the Perfect Human, it is the foundational text of the Shiʿi reading of ʿirfān — known in the West until now chiefly through Henry Corbin's French edition.` +
+      `\n\n` +
+      `Presented here in its first complete English translation, it opens the tradition's great meeting-place of Shiʿism and Sufism to the English reader.`,
+    credits: [{ role: 'Edited by', name: 'Leyya Kalla' }],
+  },
 ];
