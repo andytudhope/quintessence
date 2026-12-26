@@ -103,6 +103,28 @@ export const forthcoming: ForthcomingTitle[] = [
     ],
   },
   {
+    id: 'arais-al-bayan-brides',
+    title: 'ʿArāʾis al-Bayān: The Brides of Elucidation',
+    subtitle: 'The Forty-Two Sūra Collection',
+    author: 'Rūzbahān al-Baqlī al-Shīrāzī',
+    category: 'irfan-sufism',
+    metaDescription:
+      `ʿArāʾis al-Bayān: The Brides of Elucidation — Rūzbahān al-Baqlī's Sufi commentary on forty-two sūras of the Qurʾān, in English. Forthcoming from Quintessence Publishing.`,
+    description:
+      `Rūzbahān al-Baqlī called his commentary “The Brides of Elucidation”, for the hidden meanings of the Qurʾān are like brides, unveiled only to those who love them. This volume gathers his commentary on forty-two sūras, from al-Fātiḥa to al-Nās.` +
+      `\n\n` +
+      `The sūras, in the order of the muṣḥaf: al-Fātiḥa (1), al-Tawba (9), Hūd (11), al-Naḥl (16), al-Isrāʾ (17), al-Kahf (18), al-Nūr (24), al-Shuʿarāʾ (26), al-Naml (27), al-Qaṣaṣ (28), al-ʿAnkabūt (29), al-Sajda (32), Yā Sīn (36), al-Ṣāffāt (37), Ṣād (38), Fuṣṣilat (41), al-Dukhān (44), al-Aḥqāf (46), Qāf (50), al-Ṭūr (52), al-Najm (53), al-Qamar (54), al-Raḥmān (55), al-Wāqiʿa (56), al-Ḥadīd (57), al-Jumuʿa (62), al-Munāfiqūn (63), al-Mulk (67), al-Muddaththir (74), al-Qiyāma (75), al-Insān (76), al-Nabaʾ (78), al-Burūj (85), al-Aʿlā (87), al-Ghāshiya (88), al-Balad (90), al-Ḍuḥā (93), al-Sharḥ (94), al-Qadr (97), al-Ikhlāṣ (112), al-Falaq (113), and al-Nās (114).` +
+      `\n\n` +
+      `Rūzbahān (d. 606/1209) was a Persian Sufi master of Shiraz. He writes from vision, in dense and ecstatic language, and sets beside his own words the sayings of the early masters: Ibn ʿAṭāʾ, Sahl al-Tustarī, Jaʿfar al-Ṣādiq, al-Junayd and al-Ḥallāj. Each section gives the Qurʾānic Arabic and an English translation of the verses, followed by the commentary, with notes and a glossary.` +
+      `\n\n` +
+      `In these pages the breast of the gnostic is the niche of the Light Verse, and his heart is its glass. The sleepers of the Cave rest in the gardens of God’s holiness. Noah is told to build the ark, but not to rely upon it.` +
+      `\n\n` +
+      `The same forty-two sūras appear in al-Baḥr al-Madīd: The Allusions, so that Rūzbahān and Ibn ʿAjība may be read side by side.` +
+      `\n\n` +
+      `A master of love on the Book of God, now in English.`,
+    credits: [{ role: 'Edited by', name: 'Leyya Kalla' }],
+  },
+  {
     id: 'the-utmost-elucidation',
     title: 'The Utmost Elucidation',
     subtitle: 'In the Discernment of Time',
