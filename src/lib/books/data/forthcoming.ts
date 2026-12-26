@@ -96,7 +96,7 @@ export const forthcoming: ForthcomingTitle[] = [
       `\n\n` +
       `The book is practical as well as contemplative. Its themes are courtesy with God, companionship with His friends, poverty and remembrance, and the passage from knowledge to witnessing.` +
       `\n\n` +
-      `A master's reading of the Qurʾān as a guide for the heart, now in English.`,
+      `This is the first English translation of Ibn ʿAjība's Allusions gathered across these forty-two sūras, most of which appear in English for the first time — a master's reading of the Qurʾān as a guide for the heart.`,
     credits: [
       { role: 'Translated by', name: 'Hadeer Allam' },
       { role: 'Edited by', name: 'Leyya Kalla' },
